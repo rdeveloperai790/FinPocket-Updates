@@ -1,5 +1,5 @@
 # FinPocket Updates
 
-Official public distribution channel for FinPocket Android. Download stable, signed APKs from [Releases](https://github.com/reynanbactong/FinPocket-Updates/releases). The application checks this repository only when the user requests an update. Financial records are stored locally; do not upload backups or personal records here.
+Download the signed Android APK from [Releases](https://github.com/rdeveloperai790/FinPocket-Updates/releases). If your existing production installation cannot update after the repository move, back up your data and install the latest signed FinPocket.apk over the existing application. Do not uninstall it first.
 
-No APK has been published yet.
+This repository is public. Never upload financial records, backups or signing credentials.
